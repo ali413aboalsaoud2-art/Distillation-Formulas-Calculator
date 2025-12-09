@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Distillation Chemistry Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': 'hsl(210, 40%, 50%)',
+              'primary-focus': 'hsl(210, 40%, 40%)',
+              'primary-content': 'hsl(210, 40%, 98%)',
+
+              'base-100': 'hsl(0, 0%, 100%)',
+              'base-200': 'hsl(210, 40%, 96%)',
+              'base-300': 'hsl(210, 40%, 90%)',
+              'base-content': 'hsl(210, 40%, 10%)',
+              
+              'dark-base-100': 'hsl(215, 28%, 18%)',
+              'dark-base-200': 'hsl(215, 28%, 14%)',
+              'dark-base-300': 'hsl(215, 28%, 10%)',
+              'dark-base-content': 'hsl(210, 40%, 98%)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+     <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+     <script src="https://unpkg.com/recharts/umd/Recharts.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-base-100 dark:bg-dark-base-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

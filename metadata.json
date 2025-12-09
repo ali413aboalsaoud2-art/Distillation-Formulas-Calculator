@@ -1,0 +1,5 @@
+{
+  "name": "Distillation Chemistry Calculator",
+  "description": "An interactive web application for visualizing distillation chemistry formulas with a graph calculator. It also provides maintenance procedures for water distillation devices and supports both light and dark themes.",
+  "requestFramePermissions": []
+}
